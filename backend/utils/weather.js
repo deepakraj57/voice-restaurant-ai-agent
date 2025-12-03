@@ -2,7 +2,7 @@
 import axios from "axios";
 
 export const getWeather = async (date) => {
-  const API_KEY = "YOUR_OPENWEATHERMAP_KEY";
+  const API_KEY = "51cf5a0a289f4d80be88de54dc23678b";
 
   const res = await axios.get(
     `https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=${API_KEY}`
